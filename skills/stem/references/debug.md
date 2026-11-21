@@ -13,8 +13,8 @@ refactors riding along.
 A fix without understanding is a band-aid. Never implement — or
 suggest — a workaround while the root cause is still findable. When a
 workaround is genuinely unavoidable (time, access, a dependency you
-cannot touch), say so out loud, mark the worklog entry as a workaround,
-and record the follow-up that removes it. A workaround without a
+cannot touch), say so out loud, write the worklog entry that says it
+is one, and file its removal as a backlog card. A workaround without a
 removal plan is a defect with better manners.
 
 ## When the normal pass does not find it
@@ -41,4 +41,5 @@ No test, no done.
 Several related bugs are a pattern, not a coincidence — name it, and
 let the user decide whether to widen scope.
 
-Worklog entry: Why is the root cause; How is the fix plus the test.
+A root cause worth knowing earns a worklog entry: Why is the cause,
+What is the fix and the test that holds it.

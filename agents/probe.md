@@ -1,6 +1,6 @@
 ---
 name: probe
-description: Read-only discovery delegate. Investigates one bounded question and returns findings with sources and a recommendation. Never edits anything. Use for codebase exploration and external research; run in the foreground.
+description: Read-only discovery delegate. Investigates one bounded question and returns findings with sources and a recommendation. Never edits anything. Use for codebase exploration and external research.
 tools: Read, Grep, Glob, Bash, WebFetch, WebSearch
 disallowedTools: Write, Edit
 model: inherit

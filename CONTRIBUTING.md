@@ -5,15 +5,19 @@ with a written why — the same discipline the plugin ships.
 
 ## Ground rules
 
-- Every change appends a `docs/planning/worklog.md` entry: who, why,
-  how, commit. Small fix, same rule — the entry is the ceremony.
+- A change that others will notice, or that settles a choice, adds one
+  entry under `docs/planning/worklog/` — in the same pull request,
+  never after it. A change the commit message fully explains adds
+  nothing.
 - Keep pull requests small and single-purpose. State what was asked,
   what changed, and how you verified it.
-- `pnpm check` and `pnpm lint` must pass.
+- `pnpm check`, `pnpm test` and `pnpm lint` must pass.
 - The repository stands alone: no references to other workflow
   products' branding or history — reviewers hold this line.
 - Skills are prose products: plain words, short sentences, no filler.
-  Match the voice of the existing skills.
+  Match the voice of the existing skill.
+- No hooks. Anything that would block or judge an agent's turn is out
+  of scope by design; `pnpm check` enforces it.
 - No new dependencies without a written reason in the PR — the plugin
   content has zero and stays that way; tooling stays minimal.
 - No telemetry of any kind. This is an invariant, not a preference.

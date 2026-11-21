@@ -1,7 +1,7 @@
 {
   "name": "stem",
   "metadata": {
-    "description": "Engineering discipline for coding agents: size the work, keep every change on the record, verify against intent, never lose a session."
+    "description": "Engineering discipline for coding agents: size the work, keep the record that matters, verify against intent, never lose a session."
   },
   "owner": {
     "name": "Mark Skrypka"
@@ -9,16 +9,26 @@
   "plugins": [
     {
       "name": "stem",
-      "description": "One skill carrying the whole discipline, two agents, per-host session protection. Plan first, build clean, keep every change on the record. stem.cooking",
-      "version": "0.1.0",
+      "description": "One skill carrying the whole discipline, two agents, a board of initiatives, no hooks. Plan first, build clean, keep the record that matters. stem.cooking",
+      "version": "0.2.0",
       "author": {
         "name": "Mark Skrypka"
       },
       "source": "./",
       "category": "development",
       "homepage": "https://stem.cooking",
-      "repository": "https://github.com/markskrypka/stem",
-      "tags": ["engineering", "discipline", "workflow", "planning", "worklog", "skills", "agents"]
+      "repository": "https://github.com/skrypka-mark/stem",
+      "tags": [
+        "engineering",
+        "discipline",
+        "workflow",
+        "planning",
+        "worklog",
+        "kanban",
+        "estimates",
+        "skills",
+        "agents"
+      ]
     }
   ]
 }

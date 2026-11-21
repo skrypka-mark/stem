@@ -11,8 +11,8 @@ asked for "deep research":
 
 - **Scan** — the default: one probe agent, one question, a short
   timebox.
-- **Deep** — several probe agents in parallel (still in the foreground),
-  each briefed with a different angle — alternatives, primary sources,
+- **Deep** — several probe agents in parallel, each briefed with a
+  different angle — alternatives, primary sources,
   counter-evidence, current state — findings cross-checked before the
   recommendation.
 
@@ -25,20 +25,21 @@ triggers say Deep — widen once, say so, and still stop at the timebox.
 
 ## Delegation
 
-Delegate discovery to the probe agent (foreground, read-only, web
-allowed) or the host's built-in explorer. The brief always demands:
+Delegate discovery to the probe agent (read-only, web allowed) or the
+host's built-in explorer. The brief always demands:
 findings with sources or file paths, uncertainty marked, a
 recommendation, and a summary-only return.
 
 Persist the finding as a short note before acting on it:
 
-- initiative work → `docs/planning/active/<slug>/research/<date>-<topic>.md`
-- standalone → `docs/planning/research/<date>-<topic>.md`
+- initiative work → `active/<slug>/research/<date>-<topic>.md`
+- standalone → `research/<date>-<topic>.md`, at the top of the planning
+  folder
 
 Note shape: the question · findings, each marked verified / strong /
 inferred · the recommendation · gaps. Never claim more certainty than
 the evidence carries; "not found" is a valid finding and gets written
 down too.
 
-Stop at the timebox: recommend with what exists, or ask the user for
-more time. Never silently keep digging.
+Stop at the timebox: recommend with what exists, and say what more
+time would buy. Never silently keep digging.

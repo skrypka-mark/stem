@@ -1,21 +1,23 @@
 # handoff — leave the room ready
 
-Reconcile first: is the worklog current? Does the active initiative's
-`work.md` show the true status and the exact next action, right now?
-Are decisions recorded and research notes persisted? Sweep `active/`:
-anything accepted but not yet archived moves to `archive/<year>/` now,
-and every remaining state note must be true today, not merely recent.
+Most of this is already true if the work was done as described: pieces
+ticked as they were verified, entries written with their changes.
+Handoff checks it.
 
-Write the state note at the top of the active initiative's `work.md`:
-one line for where things stand, one for the next action, one for any
-blocker. Regenerate the managed block in the agent files to match —
-the next session reads it before anything else.
+- Every piece that is done is ticked, and nothing unfinished is.
+- The first unticked piece really is the next action. If the next
+  step is something else, the plan is wrong — fix the plan.
+- If the work is stopped on something outside it, the card says so in
+  `waiting:`.
+- Anything that lives only in this conversation — a choice made, a
+  finding, a constraint the user stated — goes where it belongs: a
+  `decision` entry, a research note, the contract. Or tell the user
+  exactly what would be lost.
+- Finished work that is uncommitted: commit it if the project's git
+  rule allows; otherwise say what is waiting to be committed.
 
-Run the cold-start check: could a fresh session, reading
-`docs/planning/` alone, state the goal, the current status, the
-material decisions, and the next action? If anything important lives
-only in this conversation, persist it now — or tell the user exactly
-what would be lost.
+Cold-start check: could a fresh session, with the planning folder
+alone, state the goal, what is done, the material decisions and the
+next action? If not, the gap is what to write.
 
-Offer the commit if accepted work sits uncommitted. Then close with one
-line: what the next session should do first.
+Close with one line: what the next session should do first.

@@ -1,7 +1,19 @@
-# Worklog
+# Worklog — 0.1, frozen
 
-One entry per change, newest first. Format: date · type · title, then
-By / Why / How / Ref.
+This is the single-file worklog of 0.1. Nothing is added here any
+more: from 0.2 an entry is one file under `worklog/`, written only
+when a change earns one.
+
+## 2026-10-21 · fix · Point install paths at the skrypka-mark account
+
+By: Claude (Opus 5.5) for Mark Skrypka
+Why: the GitHub account moved from markskrypka back to skrypka-mark.
+The old name is now free to register, so anyone who claimed it could
+serve their own repo at the install path in the README.
+How: replaced markskrypka with skrypka-mark in the plugin and
+marketplace manifests, the README install commands, the hooks README,
+and the v1-build planning notes.
+Ref: this commit.
 
 ## 2026-08-05 · feat · V1: the stem skill, agents, hooks, site shell
 

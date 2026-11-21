@@ -1,14 +1,23 @@
 {
   "name": "stem",
   "displayName": "stem.cooking",
-  "version": "0.1.0",
-  "description": "Engineering discipline for coding agents: size the work, keep every change on the record, verify against intent, never lose a session. stem.cooking",
+  "version": "0.2.0",
+  "description": "Engineering discipline for coding agents: size the work, keep the record that matters, verify against intent, never lose a session. stem.cooking",
   "author": {
     "name": "Mark Skrypka"
   },
   "homepage": "https://stem.cooking",
-  "repository": "https://github.com/markskrypka/stem",
+  "repository": "https://github.com/skrypka-mark/stem",
   "license": "Apache-2.0",
-  "keywords": ["engineering", "discipline", "workflow", "planning", "worklog", "skills", "agents"],
-  "hooks": "./hooks/claude-code.hooks.json"
+  "keywords": [
+    "engineering",
+    "discipline",
+    "workflow",
+    "planning",
+    "worklog",
+    "kanban",
+    "estimates",
+    "skills",
+    "agents"
+  ]
 }

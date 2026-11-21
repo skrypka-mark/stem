@@ -1,6 +1,6 @@
 ---
 name: gate
-description: Independent verification delegate. Checks finished work against what was actually asked, runs the tests, reports findings by severity. Never edits anything. Use before completing consequential work; run in the foreground.
+description: Independent verification delegate. Checks finished work against what was actually asked, runs the tests, reports findings by severity. Never edits anything. Use before completing consequential work.
 tools: Read, Grep, Glob, Bash
 disallowedTools: Write, Edit
 model: inherit
