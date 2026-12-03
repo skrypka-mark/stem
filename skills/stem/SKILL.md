@@ -135,8 +135,9 @@ work; a decision or an incident is an entry of its own:
 - someone outside the diff will notice: users, operators, API
   consumers, a teammate's workflow;
 - a choice was made that is costly to reverse, or that turns down the
-  obvious alternative — a `decision`, and this is where decisions are
-  kept;
+  obvious alternative — a `decision`, and this is where the project's
+  decisions are kept (one about the business itself goes to the
+  organization's truth, below);
 - something was learned the hard way: a root cause, a workaround and
   the plan to remove it, an approach that failed; an outage is an
   `incident`;
@@ -153,6 +154,31 @@ both for anyone who asks, without a second commit to write them down.
 Before it merges, edit it freely; after, never — later news is a new
 entry. If the name is taken, look first: the same slug on the same day
 is usually the same work done twice.
+
+## The organization's truth
+
+Some projects answer to a source of truth outside them: a repository
+or wiki where the organization keeps what is decided and true about
+the business — strategy, prices, policies, how its people work. When
+the project's agent file names one, it outranks the project's own
+docs on what it covers:
+
+- Before work that depends on it, read the part that bears on the
+  task and name the file you rely on. If it cannot be reached, say so
+  rather than work from memory.
+- A request or a project doc that disagrees with it is a question:
+  name the conflict and ask which is right. Never pick a side in
+  silence.
+- A decision about the business, not the code, is recorded there, by
+  its own rules — usually a pull request someone reviews. The worklog
+  keeps the decisions about the project itself.
+- It holds what is true, not what is planned. When shipped work makes
+  one of its statements wrong, so that someone acting on it would now
+  make a mistake, propose the correction there once the work is live.
+  That proposal changes the truth; it is not a note about work already
+  committed. Most work changes nothing there.
+
+Where the agent file names none, none of this applies.
 
 ## Lessons — do not fail the same way twice
 

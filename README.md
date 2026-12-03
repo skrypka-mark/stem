@@ -123,6 +123,12 @@ nothing is written after a merge to say that it happened — no commit
 hashes to fill in, no "merged" or "deployed" notes. Which commit and
 pull request an entry belongs to is read from git when someone asks.
 
+When your organization keeps what is decided about the business in
+one reviewed place outside the project — a company repository every
+agent reads — name it in your agent file. Sessions then read it before
+work that depends on it, ask when a request disagrees with it, and
+propose a correction there once shipped work makes it wrong.
+
 This repository runs under its own discipline: see
 [docs/planning/](docs/planning/) for the live example.
 
