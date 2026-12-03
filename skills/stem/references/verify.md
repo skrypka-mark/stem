@@ -5,6 +5,11 @@ what was actually asked. Check each item against what exists now: run
 the tests, run the thing itself, read the final diff. Passing tests
 alone never equal done.
 
+If the project's agent file names an organization's truth (SKILL.md),
+check the change against the part of it that bears on the work too. A
+contradiction nobody asked for is material; one the user asked for is
+a correction to propose there once the work is live.
+
 Report findings by severity — and only the first two enter scope
 automatically:
 
